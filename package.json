@@ -1,0 +1,30 @@
+{
+  "name": "app-reconciliation",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test",
+    "demo:generate": "node scripts/make-demo.mjs",
+    "mobile:sync": "npm run build && cap sync",
+    "mobile:android": "npm run build && cap sync android",
+    "mobile:ios": "npm run build && cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/ios": "^8.6.3",
+    "idb": "^8.0.4",
+    "read-excel-file": "^9.3.25"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.3",
+    "exceljs": "^4.4.0",
+    "playwright-core": "^1.65.2",
+    "vite": "^7.3.0"
+  }
+}
