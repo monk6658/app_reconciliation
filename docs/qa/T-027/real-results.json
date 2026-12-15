@@ -1,0 +1,31 @@
+{
+  "appVersion": "0.7.0",
+  "realInput": true,
+  "errors": 0,
+  "externalRequests": 0,
+  "checks": [
+    {
+      "name": "missing-party real-pattern return: visible evidence, preview, link, no double deduction, reload and undo",
+      "passed": true
+    },
+    {
+      "name": "independent pypdf reads every real date, signed amount and balance identically",
+      "passed": true
+    },
+    {
+      "name": "PDF row count, unique identity, unchanged old records/consumption/income, bank-only direction overview",
+      "passed": true
+    },
+    {
+      "name": "renamed PDF reimport deduplicates; refresh, direction drilldown, page provenance, balance and date precision persist",
+      "passed": true
+    },
+    {
+      "name": "no private bill bytes in served routes/build; no application errors or external requests",
+      "passed": true
+    }
+  ],
+  "browser": "158.0.8127.90",
+  "bankCount": 289,
+  "passed": 5
+}

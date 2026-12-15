@@ -1,0 +1,68 @@
+{
+  "realFileInput": true,
+  "executedAt": "2026-12-11T12:29:24.446Z",
+  "node": "v24.20.0",
+  "dataWritten": "anonymous counts and boolean gates only",
+  "checks": [
+    {
+      "name": "real source parsed without invalid rows",
+      "passed": true
+    },
+    {
+      "name": "independent Excel reader confirms string identifiers and exact integer-cent amounts",
+      "passed": true
+    },
+    {
+      "name": "initial source fields and long identifiers retained exactly",
+      "passed": true
+    },
+    {
+      "name": "report total equals independent source expense sum",
+      "passed": true
+    },
+    {
+      "name": "note edit, exact seconds, reimport and undo retained source",
+      "passed": true
+    },
+    {
+      "name": "real related rows confirmed together with an explicit exception and unselected row",
+      "passed": true,
+      "relatedRecords": 22,
+      "selectedRecords": 20
+    },
+    {
+      "name": "group confirmation survives reload/reimport and whole-group undo restores source categorization",
+      "passed": true
+    },
+    {
+      "name": "real payment-only descriptions do not spread; broad merchant default is single selection",
+      "passed": true,
+      "merchantCandidates": 23
+    },
+    {
+      "name": "final amount invariant, zero browser errors and local-only requests",
+      "passed": true
+    }
+  ],
+  "browserErrors": 0,
+  "externalRequests": 0,
+  "appVersion": "0.2.1",
+  "records": 223,
+  "uniqueIds": 223,
+  "invalidRows": 0,
+  "expenseRecords": 179,
+  "browser": "158.0.8127.90",
+  "first": {
+    "added": 223,
+    "duplicate": 0,
+    "conflict": 0,
+    "invalid": 0
+  },
+  "reimport": {
+    "added": 0,
+    "duplicate": 223,
+    "conflict": 0,
+    "invalid": 0
+  },
+  "passed": true
+}

@@ -1,0 +1,65 @@
+{
+  "appVersion": "0.5.0",
+  "executedAt": "2026-12-11T15:23:33.484Z",
+  "realFileInput": true,
+  "checks": [
+    {
+      "name": "independent Excel and .NET CSV readers verify every original identifier and integer-cent amount",
+      "passed": true
+    },
+    {
+      "name": "reported fully returned transfer contributes zero actual expense and income while preserving original amount",
+      "passed": true
+    },
+    {
+      "name": "both sources reimport without duplicates, conflicts or loss after the storage upgrade",
+      "passed": true
+    },
+    {
+      "name": "default near month, chart-first overview, no utility card or piled transaction rows, and auto-dismiss import feedback",
+      "passed": true
+    },
+    {
+      "name": "one consistent period dialog chooses a specific year and applies custom dates without changing the ledger",
+      "passed": true
+    },
+    {
+      "name": "combined and per-source net amounts reconcile with declared returns included exactly once",
+      "passed": true
+    },
+    {
+      "name": "utility sector opens a proportional breakdown first, then only selected utility transactions",
+      "passed": true
+    },
+    {
+      "name": "month-bar click selects the exact month within the displayed statistical range",
+      "passed": true
+    },
+    {
+      "name": "true 20-row pagination visits every row once, search resets the page, returned detail shows zero and original amount",
+      "passed": true
+    },
+    {
+      "name": "expanded merchant groups replace their 10-row page instead of appending, and can be collapsed",
+      "passed": true
+    },
+    {
+      "name": "real-ledger merge/refresh/undo restores original mapping with every amount, timestamp and raw source intact",
+      "passed": true
+    },
+    {
+      "name": "real source bytes remain unavailable from static routes and production ships only the fictional demo",
+      "passed": true
+    },
+    {
+      "name": "no uncaught application errors or external data requests",
+      "passed": true
+    }
+  ],
+  "browserErrors": 0,
+  "externalRequests": 0,
+  "records": 1189,
+  "uniqueIds": 1189,
+  "browser": "158.0.8127.90",
+  "passed": 13
+}

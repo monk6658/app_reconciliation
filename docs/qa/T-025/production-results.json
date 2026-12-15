@@ -1,0 +1,26 @@
+{
+  "appVersion": "0.5.0",
+  "productionBundle": true,
+  "fictionalInput": true,
+  "errors": 0,
+  "externalRequests": 0,
+  "checks": [
+    {
+      "name": "compiled parser, returned-transfer net and latest chart styles",
+      "passed": true
+    },
+    {
+      "name": "compiled utility chart selection and filtered detail navigation",
+      "passed": true
+    },
+    {
+      "name": "compiled persistent category merge survives reload without altering total",
+      "passed": true
+    },
+    {
+      "name": "no script errors or external data requests",
+      "passed": true
+    }
+  ],
+  "passed": 4
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "appVersion": "0.4.0",
+  "browser": "158.0.8127.90",
+  "results": [
+    {
+      "name": "首次导入与独立金额预期",
+      "result": "passed"
+    },
+    {
+      "name": "UX-001/004：备注编辑保留秒数与带符号原始金额",
+      "result": "passed"
+    },
+    {
+      "name": "UX-002：金额/分类修改后重导原文件全部去重且保留确认",
+      "result": "passed"
+    },
+    {
+      "name": "UX-005：比对原始商品/单号/来源，两侧均可删改，合并前后金额正确",
+      "result": "passed"
+    },
+    {
+      "name": "UX-003：撤销性质修改恢复退款关联，刷新保持净额",
+      "result": "passed"
+    },
+    {
+      "name": "UX-007：弹窗 Tab 焦点约束、Escape 关闭和触发按钮焦点恢复",
+      "result": "passed"
+    },
+    {
+      "name": "删除/恢复均先预览，恢复保持秒数和原记录",
+      "result": "passed"
+    },
+    {
+      "name": "UX-006：跨年年月标签、空月份、可见金额和点击下钻",
+      "result": "passed"
+    },
+    {
+      "name": "UX-010：文件真实覆盖日期与累计交易日期可见",
+      "result": "passed"
+    },
+    {
+      "name": "修复后四期间与错误日期回归：退款净额、自然年、今日自定义及切回源记录保留",
+      "result": "passed"
+    },
+    {
+      "name": "320/390/768/1440 概览无横向页面溢出",
+      "result": "passed",
+      "layouts": [
+        {
+          "width": 320,
+          "documentWidth": 320
+        },
+        {
+          "width": 390,
+          "documentWidth": 390
+        },
+        {
+          "width": 768,
+          "documentWidth": 768
+        },
+        {
+          "width": 1440,
+          "documentWidth": 1440
+        }
+      ]
+    },
+    {
+      "name": "UX-008：取消替换样本后清除读取状态，原数据不变",
+      "result": "passed"
+    },
+    {
+      "name": "UX-009：错误文件使用中文可恢复提示",
+      "result": "passed"
+    },
+    {
+      "name": "相关商户批量归类：逐笔选择、例外保护和期间外预览，只改所选",
+      "result": "passed"
+    },
+    {
+      "name": "批量分类刷新后可整组撤销，恢复期间外记录，确认例外保留",
+      "result": "passed"
+    },
+    {
+      "name": "当前期间分类范围不会改历史范围外记录",
+      "result": "passed"
+    },
+    {
+      "name": "相同商品描述可跨商户列候选，已确认记录不被再次覆盖",
+      "result": "passed"
+    },
+    {
+      "name": "仅本笔分类和预览返回保留选择，未确认不写入，保存不扩散",
+      "result": "passed"
+    },
+    {
+      "name": "转账等性质待确认记录须明确同意纳入消费才允许分类确认",
+      "result": "passed"
+    },
+    {
+      "name": "综合平台默认只选本笔、通用付款描述不扩散，显式全选仍能统一分类",
+      "result": "passed"
+    },
+    {
+      "name": "历史账本兼容：升级未确认建议，保留人工例外和真正来源变化，隐藏自身修改误报",
+      "result": "passed"
+    },
+    {
+      "name": "浏览器批量保存失败原子回滚，不产生半组修改",
+      "result": "passed"
+    },
+    {
+      "name": "所有正常交互无未处理浏览器脚本异常",
+      "result": "passed"
+    }
+  ],
+  "errors": []
+}

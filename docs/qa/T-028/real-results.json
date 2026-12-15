@@ -1,0 +1,47 @@
+{
+  "appVersion": "0.8.0",
+  "realInput": true,
+  "errors": 0,
+  "externalRequests": 0,
+  "checks": [
+    {
+      "name": "first-use bank entry and WeChat import",
+      "passed": true
+    },
+    {
+      "name": "real-pattern red packet recommendation, explicit manual evidence, zero double deduction, object group and reload",
+      "passed": true
+    },
+    {
+      "name": "full returned transfer is linked without changing zero actual consumption",
+      "passed": true
+    },
+    {
+      "name": "category creation, rename, deletion with reassignment, undo and persistent historical mapping",
+      "passed": true
+    },
+    {
+      "name": "independent pypdf compares every actual CMB date, signed amount and balance",
+      "passed": true
+    },
+    {
+      "name": "CMB auto-detection, exact count, no extra consumption, old rows unchanged and renamed reimport deduplicates",
+      "passed": true
+    },
+    {
+      "name": "two banks share one compact entry and funding filter; platform consumption appears under bank without duplicating global total",
+      "passed": true
+    },
+    {
+      "name": "no browser errors or external requests; actual private PDF URLs never return source bytes",
+      "passed": true
+    },
+    {
+      "name": "isolated reset cancel/input guard, atomic scope, empty reload and clean reimport",
+      "passed": true
+    }
+  ],
+  "browser": "158.0.8127.90",
+  "cmbCount": 10,
+  "passed": true
+}

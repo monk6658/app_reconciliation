@@ -1,0 +1,112 @@
+{
+  "appVersion": "0.4.0",
+  "executedAt": "2026-12-11T14:14:27.540Z",
+  "realFileInput": true,
+  "node": "v24.20.0",
+  "browserErrors": 0,
+  "externalRequests": 0,
+  "checks": [
+    {
+      "name": "independent .NET CSV/GB18030 reader verifies all Alipay identifiers and exact cents",
+      "passed": true
+    },
+    {
+      "name": "independent Excel reader verifies WeChat string identifiers and integer cents",
+      "passed": true
+    },
+    {
+      "name": "both sources parse without invalid rows or duplicate identifiers",
+      "passed": true
+    },
+    {
+      "name": "category and monthly totals reconcile exactly to recognized consumption",
+      "passed": true
+    },
+    {
+      "name": "automatic transfer recognition only moves money from uncertain to consumption, preserving their combined amount",
+      "passed": true
+    },
+    {
+      "name": "mixed-source import, repeated imports and refresh preserve every record without double counting",
+      "passed": true
+    },
+    {
+      "name": "default same-name grouping, expandable rows, per-group pagination, collapse and reopen retain every original record",
+      "passed": true
+    },
+    {
+      "name": "source totals add to combined consumption; source selection persists through category and utility drilldowns",
+      "passed": true
+    },
+    {
+      "name": "water, electricity, gas and combined bills use the same source/period/refund context as the report",
+      "passed": true
+    },
+    {
+      "name": "source changes and period switching preserve the full ledger and restore the original combined report",
+      "passed": true
+    },
+    {
+      "name": "source filters and note search isolate the relevant transactions without changing stored data",
+      "passed": true
+    },
+    {
+      "name": "pending work contains only unclassified or uncertain records; recognized categories remain adjustable",
+      "passed": true
+    },
+    {
+      "name": "counterparty batch neutral excludes confirmed exceptions and other accounts, survives refresh and reimport",
+      "passed": true
+    },
+    {
+      "name": "uncertain transfers can be classified together only after explicit consumption confirmation",
+      "passed": true
+    },
+    {
+      "name": "all simulated edits are undone with original amounts, timestamps, raw rows and report total intact",
+      "passed": true
+    },
+    {
+      "name": "private source exports are not served by Vite and production contains only the fictional demo",
+      "passed": true
+    },
+    {
+      "name": "no browser script errors or external network requests",
+      "passed": true
+    }
+  ],
+  "wechat": {
+    "records": 223,
+    "uniqueIds": 223,
+    "kinds": {
+      "expense": 191,
+      "uncertain": 14,
+      "refund": 11,
+      "income": 7
+    },
+    "recognizedExpenses": 177,
+    "uncategorizedExpenses": 14,
+    "pendingGroups": 20,
+    "pendingRecords": 28
+  },
+  "alipay": {
+    "records": 966,
+    "uniqueIds": 966,
+    "kinds": {
+      "expense": 885,
+      "refund": 39,
+      "excluded": 18,
+      "neutral": 22,
+      "income": 2
+    },
+    "recognizedExpenses": 878,
+    "uncategorizedExpenses": 7,
+    "pendingGroups": 7,
+    "pendingRecords": 7
+  },
+  "invalidRows": 0,
+  "browser": "158.0.8127.90",
+  "displayGroups": 344,
+  "utilityRecords": 16,
+  "passed": 17
+}

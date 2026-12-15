@@ -1,0 +1,107 @@
+{
+  "appVersion": "0.8.0",
+  "executedAt": "2026-12-11T20:35:51.119Z",
+  "realFileInput": false,
+  "checks": [
+    {
+      "name": "reported fully returned transfer contributes zero actual expense and income while preserving original amount",
+      "passed": true
+    },
+    {
+      "name": "both sources reimport without duplicates, conflicts or loss after the storage upgrade",
+      "passed": true
+    },
+    {
+      "name": "default near month, chart-first overview, no utility card or piled transaction rows, and auto-dismiss import feedback",
+      "passed": true
+    },
+    {
+      "name": "one consistent period dialog chooses a specific year and applies custom dates without changing the ledger",
+      "passed": true
+    },
+    {
+      "name": "combined and per-source net amounts reconcile with declared returns included exactly once",
+      "passed": true
+    },
+    {
+      "name": "utility sector opens a proportional breakdown first, then only selected utility transactions",
+      "passed": true
+    },
+    {
+      "name": "month-bar click selects the exact month within the displayed statistical range",
+      "passed": true
+    },
+    {
+      "name": "true 20-row pagination visits every row once, search resets the page, returned detail shows zero and original amount",
+      "passed": true
+    },
+    {
+      "name": "expanded merchant groups replace their 10-row page instead of appending, and can be collapsed",
+      "passed": true
+    },
+    {
+      "name": "chart keyboard selection and invalid-period cancellation keep the same chart-to-detail and date rules",
+      "passed": true
+    },
+    {
+      "name": "unmatched income stays unconfirmed; transfer recommendations are labelled, proved merchant candidates and net stay correct",
+      "passed": true
+    },
+    {
+      "name": "merge preview, persistence across refresh and future import mapping preserve base categories and net total",
+      "passed": true
+    },
+    {
+      "name": "explicit remembered object rule applies only to future eligible rows, skips deposit and preserves manual exceptions on reimport",
+      "passed": true
+    },
+    {
+      "name": "saved object rules can be deleted and rule changes can be undone without rewriting existing confirmations",
+      "passed": true
+    },
+    {
+      "name": "selected batch scope, exclusions, nature preview and undo remain functional after chart redesign",
+      "passed": true
+    },
+    {
+      "name": "failed browser transaction rolls back both records and persistent classification plan atomically",
+      "passed": true
+    },
+    {
+      "name": "version-1 browser ledger migrates to schema 2 while confirmed categories and original returned amount survive",
+      "passed": true
+    },
+    {
+      "name": "responsive chart layouts and invalid-file recovery preserve existing records",
+      "passed": true
+    },
+    {
+      "name": "no uncaught application errors or external data requests",
+      "passed": true
+    }
+  ],
+  "browserErrors": 0,
+  "externalRequests": 0,
+  "records": 54,
+  "uniqueIds": 54,
+  "browser": "158.0.8127.90",
+  "layouts": [
+    {
+      "width": 320,
+      "content": 320
+    },
+    {
+      "width": 390,
+      "content": 390
+    },
+    {
+      "width": 768,
+      "content": 768
+    },
+    {
+      "width": 1440,
+      "content": 1440
+    }
+  ],
+  "passed": 19
+}

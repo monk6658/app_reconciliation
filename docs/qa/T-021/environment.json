@@ -1,0 +1,14 @@
+{
+  "browser": "158.0.8127.90",
+  "url": "http://127.0.0.1:5173/",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "locale": "zh-CN",
+  "timezone": "Asia/Shanghai",
+  "data": "fictional only",
+  "realUserBillsUsed": false,
+  "execution": "Playwright + headless installed Chrome",
+  "normalInteractionErrors": []
+}

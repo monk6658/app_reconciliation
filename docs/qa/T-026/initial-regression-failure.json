@@ -1,0 +1,22 @@
+{
+  "appVersion": "0.5.0",
+  "executedAt": "2026-12-11T15:58:04.564Z",
+  "realFileInput": false,
+  "checks": [
+    {
+      "name": "reported fully returned transfer contributes zero actual expense and income while preserving original amount",
+      "passed": true
+    },
+    {
+      "name": "both sources reimport without duplicates, conflicts or loss after the storage upgrade",
+      "passed": true
+    }
+  ],
+  "browserErrors": 0,
+  "externalRequests": 0,
+  "records": 54,
+  "uniqueIds": 54,
+  "browser": "158.0.8127.90",
+  "failedStage": "browser",
+  "error": "Latest chart styles must be loaded"
+}

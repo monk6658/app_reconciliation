@@ -8,7 +8,7 @@ function rows() {
   return [
     ['微信支付账单明细'],
     WECHAT_HEADERS,
-    ['2026-12-01 14:20:00', '商户消费', '虚构书店', '图书', '支出', 128, '零钱', '已全额退款', 'P-001', 'M-001', '/'],
+    ['2026-12-01 14:20:00', '商户消费', '虚构书店', '图书', '支出', 128, '零钱', '支付成功', 'P-001', 'M-001', '/'],
     ['2026-12-05 11:08:00', '虚构书店-退款', '虚构书店', '图书', '收入', 48, '零钱', '退款成功', 'R-001', 'M-002', '/'],
     ['2026-12-03 09:00:00', '转账', '虚构好友', '/', '支出', 20, '零钱', '对方已收钱', 'T-001', 'M-003', '/'],
     ['2026-12-10 08:00:00', '商户消费', '虚构餐厅', '早餐', '支出', 12, '零钱', '支付成功', 'P-002', 'M-004', '/']
@@ -24,7 +24,10 @@ test('parses WeChat layout and preserves transaction IDs and cents', () => {
   assert.equal(parsed.records[0].amountCents, 12800);
   assert.equal(cents('0.07'), 7);
   assert.equal(sameSourceTransaction(parsed.records[0], { ...parsed.records[0], category: '购物' }), true);
-  assert.equal(sameSourceTransaction(parsed.records[0], { ...parsed.records[0], status: '支付成功' }), false);
+  // A changed source row, rather than a change to the editable projection.
+  const changedRows = rows();
+  changedRows[2][7] = '交易关闭';
+  assert.equal(sameSourceTransaction(parsed.records[0], parseWechatRows(changedRows).records[0]), false);
 });
 
 test('near periods end yesterday and exclude today', () => {

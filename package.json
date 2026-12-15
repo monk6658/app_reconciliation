@@ -1,13 +1,16 @@
 {
   "name": "app-reconciliation",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.8.0",
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1",
     "test": "node --test",
+    "test:browser": "node scripts/product-regression.mjs",
+    "test:funds": "node scripts/funds-regression.mjs",
+    "test:multisource": "node scripts/product-regression.mjs",
     "demo:generate": "node scripts/make-demo.mjs",
     "mobile:sync": "npm run build && cap sync",
     "mobile:android": "npm run build && cap sync android",
@@ -19,6 +22,7 @@
     "@capacitor/filesystem": "^8.1.6",
     "@capacitor/ios": "^8.6.3",
     "idb": "^8.0.4",
+    "pdfjs-dist": "^6.5.438",
     "read-excel-file": "^9.3.25"
   },
   "devDependencies": {

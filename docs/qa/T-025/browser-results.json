@@ -1,0 +1,5 @@
+{
+  "historicalAppVersion": "0.5.0",
+  "evidenceStatus": "historical-json-unavailable",
+  "note": "T-026 初次回归误沿用旧输出目录，覆盖了原 0.5.0 匿名 JSON。原机器可读记录无法恢复，不用新结果冒充。T-025 verification.md 的历史 19/19 观测与既有截图保留；本轮失败记录在 ../T-026/initial-regression-failure.json，当前版本结果在 ../T-026/browser-results.json。"
+}

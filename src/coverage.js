@@ -26,3 +26,10 @@ export function coverageStatus(imports, range) {
   }
   return 'partial';
 }
+
+export function sourceCoverageStatus(imports, range, source = '', sources = []) {
+  const selected = source ? [source] : [...new Set([...sources, ...imports.map(item => item.source ?? '微信')])];
+  const statuses = selected.map(name => coverageStatus(imports.filter(item => (item.source ?? '微信') === name), range));
+  if (!statuses.length || statuses.includes('unknown')) return 'unknown';
+  return statuses.every(status => status === 'complete') ? 'complete' : 'partial';
+}

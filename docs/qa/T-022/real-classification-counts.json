@@ -1,0 +1,31 @@
+{
+  "classifierVersion": 3,
+  "records": 223,
+  "uniqueIds": 223,
+  "invalidRows": 0,
+  "expenseRecords": 179,
+  "previousCategories": {
+    "待分类": 130,
+    "交通": 29,
+    "餐饮": 15,
+    "娱乐": 2,
+    "日用": 2,
+    "医疗": 1
+  },
+  "currentCategories": {
+    "待分类": 76,
+    "餐饮": 43,
+    "交通": 35,
+    "日用": 14,
+    "娱乐": 5,
+    "居住": 2,
+    "保险": 1,
+    "政务服务": 1,
+    "医疗": 1,
+    "运动": 1
+  },
+  "newSuggestions": 54,
+  "becameUnclassified": 0,
+  "amountInvariants": true,
+  "note": "仅为分类建议覆盖计数，不代表准确率；没有输出商户、商品、交易号或金额。"
+}

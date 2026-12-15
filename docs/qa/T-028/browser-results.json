@@ -1,0 +1,55 @@
+{
+  "appVersion": "0.8.0",
+  "realInput": false,
+  "errors": 0,
+  "externalRequests": 0,
+  "checks": [
+    {
+      "name": "first-use bank entry and WeChat import",
+      "passed": true
+    },
+    {
+      "name": "real-pattern red packet recommendation, explicit manual evidence, zero double deduction, object group and reload",
+      "passed": true
+    },
+    {
+      "name": "full returned transfer is linked without changing zero actual consumption",
+      "passed": true
+    },
+    {
+      "name": "no recommendation: exact-ID historical search, partial refund, unlink, undo and amount preview",
+      "passed": true
+    },
+    {
+      "name": "new custom category can classify selected history and explicitly remembered future imports without overwriting confirmation",
+      "passed": true
+    },
+    {
+      "name": "category creation, rename, deletion with reassignment, undo and persistent historical mapping",
+      "passed": true
+    },
+    {
+      "name": "CMB auto-detection, exact count, no extra consumption, old rows unchanged and renamed reimport deduplicates",
+      "passed": true
+    },
+    {
+      "name": "two banks share one compact entry and funding filter; platform consumption appears under bank without duplicating global total",
+      "passed": true
+    },
+    {
+      "name": "bank selector responsive layouts 320/390/768/1440",
+      "passed": true
+    },
+    {
+      "name": "no browser errors or external requests; actual private PDF URLs never return source bytes",
+      "passed": true
+    },
+    {
+      "name": "isolated reset cancel/input guard, atomic scope, empty reload and clean reimport",
+      "passed": true
+    }
+  ],
+  "browser": "158.0.8127.90",
+  "cmbCount": 3,
+  "passed": true
+}

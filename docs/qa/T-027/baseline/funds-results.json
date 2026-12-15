@@ -1,0 +1,68 @@
+{
+  "appVersion": "0.7.0",
+  "fictionalInput": true,
+  "errors": 0,
+  "externalRequests": 0,
+  "checks": [
+    {
+      "name": "first-use funds tab keeps honest import empty state",
+      "passed": true
+    },
+    {
+      "name": "two-source directions independently reconcile: out 247.75, in 220; no invented refund movement",
+      "passed": true
+    },
+    {
+      "name": "source filtering and all pagination rows reconcile without duplicated/missing movements or changing total",
+      "passed": true
+    },
+    {
+      "name": "amount/date search, displayed-amount sorting and single-payment refund arithmetic work together",
+      "passed": true
+    },
+    {
+      "name": "bucket drilldown, return, visible conditions, clear-all and consumption total preserve their respective scope",
+      "passed": true
+    },
+    {
+      "name": "neutral/closed records never imply negative expense and income-only groups show their incoming amount",
+      "passed": true
+    },
+    {
+      "name": "saved user-note search and refresh preserve both independent consumption and bill-direction totals",
+      "passed": true
+    },
+    {
+      "name": "confirmed refunds link both ways and never double-deduct consumption or create a second incoming row",
+      "passed": true
+    },
+    {
+      "name": "funds overview and filtered records fit 320/390/768/1440 with zero script errors or external requests",
+      "passed": true
+    }
+  ],
+  "browser": "158.0.8127.90",
+  "layouts": [
+    {
+      "width": 320,
+      "overview": true,
+      "records": true
+    },
+    {
+      "width": 390,
+      "overview": true,
+      "records": true
+    },
+    {
+      "width": 768,
+      "overview": true,
+      "records": true
+    },
+    {
+      "width": 1440,
+      "overview": true,
+      "records": true
+    }
+  ],
+  "passed": 9
+}

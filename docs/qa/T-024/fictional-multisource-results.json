@@ -1,0 +1,119 @@
+{
+  "appVersion": "0.4.0",
+  "executedAt": "2026-12-11T14:14:34.709Z",
+  "realFileInput": false,
+  "node": "v24.20.0",
+  "browserErrors": 0,
+  "externalRequests": 0,
+  "checks": [
+    {
+      "name": "both sources parse without invalid rows or duplicate identifiers",
+      "passed": true
+    },
+    {
+      "name": "category and monthly totals reconcile exactly to recognized consumption",
+      "passed": true
+    },
+    {
+      "name": "automatic transfer recognition only moves money from uncertain to consumption, preserving their combined amount",
+      "passed": true
+    },
+    {
+      "name": "mixed-source import, repeated imports and refresh preserve every record without double counting",
+      "passed": true
+    },
+    {
+      "name": "default same-name grouping, expandable rows, per-group pagination, collapse and reopen retain every original record",
+      "passed": true
+    },
+    {
+      "name": "source totals add to combined consumption; source selection persists through category and utility drilldowns",
+      "passed": true
+    },
+    {
+      "name": "water, electricity, gas and combined bills use the same source/period/refund context as the report",
+      "passed": true
+    },
+    {
+      "name": "source changes and period switching preserve the full ledger and restore the original combined report",
+      "passed": true
+    },
+    {
+      "name": "source filters and note search isolate the relevant transactions without changing stored data",
+      "passed": true
+    },
+    {
+      "name": "pending work contains only unclassified or uncertain records; recognized categories remain adjustable",
+      "passed": true
+    },
+    {
+      "name": "counterparty batch neutral excludes confirmed exceptions and other accounts, survives refresh and reimport",
+      "passed": true
+    },
+    {
+      "name": "uncertain transfers can be classified together only after explicit consumption confirmation",
+      "passed": true
+    },
+    {
+      "name": "all simulated edits are undone with original amounts, timestamps, raw rows and report total intact",
+      "passed": true
+    },
+    {
+      "name": "fictional Alipay source details and 320/390/768/1440 report layouts",
+      "passed": true
+    },
+    {
+      "name": "no browser script errors or external network requests",
+      "passed": true
+    }
+  ],
+  "wechat": {
+    "records": 27,
+    "uniqueIds": 27,
+    "kinds": {
+      "expense": 27
+    },
+    "recognizedExpenses": 27,
+    "uncategorizedExpenses": 0,
+    "pendingGroups": 0,
+    "pendingRecords": 0
+  },
+  "alipay": {
+    "records": 13,
+    "uniqueIds": 13,
+    "kinds": {
+      "uncertain": 5,
+      "expense": 5,
+      "excluded": 1,
+      "neutral": 1,
+      "refund": 1
+    },
+    "recognizedExpenses": 5,
+    "uncategorizedExpenses": 0,
+    "pendingGroups": 3,
+    "pendingRecords": 5
+  },
+  "invalidRows": 0,
+  "browser": "158.0.8127.90",
+  "displayGroups": 10,
+  "utilityRecords": 5,
+  "layouts": [
+    {
+      "width": 320,
+      "documentWidth": 320
+    },
+    {
+      "width": 390,
+      "documentWidth": 390
+    },
+    {
+      "width": 768,
+      "documentWidth": 768
+    },
+    {
+      "width": 1440,
+      "documentWidth": 1440
+    }
+  ],
+  "passed": 15
+}

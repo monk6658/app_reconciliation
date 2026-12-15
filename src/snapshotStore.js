@@ -1,4 +1,5 @@
 import { sameSourceTransaction } from './parser.js';
+import { applyRememberedRules, emptyPlan, validatePlan } from './categoryPlan.js';
 
 const FILES = ['ledger-a.json', 'ledger-b.json'];
 const emptyLedger = () => ({ version: 1, revision: 0, records: [], imports: [], conflicts: [] });
@@ -59,21 +60,24 @@ export function createSnapshotStore(io) {
     async loadLedger() {
       await work;
       const data = structuredClone(await load());
-      return { records: data.records, imports: data.imports.sort((a, b) => b.at.localeCompare(a.at)), conflicts: data.conflicts };
+      return { records: data.records, plan: validatePlan(data.plan ?? emptyPlan()), imports: data.imports.sort((a, b) => b.at.localeCompare(a.at)),
+        conflicts: data.conflicts.filter(item => !sameSourceTransaction(item.existing, item.incoming)) };
     },
     importRecords(parsed, filename, { removeDemo = false } = {}) {
       return mutate(data => {
         if (removeDemo) {
           data.records = data.records.filter(item => !item.id.startsWith('wechat:DEMO-'));
           data.imports = data.imports.filter(item => item.filename !== '虚构微信账单.xlsx');
+          data.conflicts = data.conflicts.filter(item => !item.existing.id.startsWith('wechat:DEMO-'));
         }
         const byId = new Map(data.records.map(item => [item.id, item]));
         const result = { newCount: 0, duplicateCount: 0, conflictCount: 0, invalidCount: parsed.problems.length };
         for (const incoming of parsed.records) {
           const existing = byId.get(incoming.id);
           if (!existing) {
-            data.records.push(incoming);
-            byId.set(incoming.id, incoming);
+            const classified = applyRememberedRules(incoming, data.plan ?? emptyPlan());
+            data.records.push(classified);
+            byId.set(incoming.id, classified);
             result.newCount++;
           } else if (sameSourceTransaction(existing, incoming)) {
             result.duplicateCount++;
@@ -83,11 +87,17 @@ export function createSnapshotStore(io) {
           }
         }
         data.imports.push({
-          id: crypto.randomUUID(), at: new Date().toISOString(), filename, source: '微信',
+          id: crypto.randomUUID(), at: new Date().toISOString(), filename, source: parsed.source ?? '微信',
           coverage: parsed.coverage, ...result, problems: parsed.problems.slice(0, 100)
         });
         return result;
       });
+    },
+    resetLedger() {
+      // Two verified empty revisions prevent the older private snapshot from
+      // restoring the old ledger if the newest snapshot later becomes corrupt.
+      return mutate(data => { data.records = []; data.imports = []; data.conflicts = []; data.plan = emptyPlan(); })
+        .then(() => mutate(data => { data.records = []; data.imports = []; data.conflicts = []; data.plan = emptyPlan(); }));
     },
     saveRecord(record) {
       return mutate(data => {
@@ -103,6 +113,17 @@ export function createSnapshotStore(io) {
           if (index < 0) throw new Error('账本中找不到待合并记录。');
           data.records[index] = record;
         }
+      });
+    },
+    saveRecords(records, plan) {
+      return mutate(data => {
+        if (plan) validatePlan(plan);
+        for (const record of records) {
+          const index = data.records.findIndex(item => item.id === record.id);
+          if (index < 0) throw new Error('账本中找不到待修改记录。');
+          data.records[index] = record;
+        }
+        if (plan) data.plan = structuredClone(plan);
       });
     }
   };

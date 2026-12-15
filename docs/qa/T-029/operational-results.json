@@ -1,0 +1,81 @@
+{
+  "version": "0.8.0",
+  "purpose": "actual user ledger import and confirmed example relationships",
+  "dedicatedPersistentBrowser": true,
+  "originalBrowserLedgersUntouched": true,
+  "counts": {
+    "微信": 223,
+    "支付宝": 966,
+    "宁波银行": 289,
+    "招商银行": 10
+  },
+  "imports": [
+    {
+      "source": "微信",
+      "new": 223,
+      "duplicates": 0,
+      "conflicts": 0,
+      "invalid": 0,
+      "totalSaved": 223
+    },
+    {
+      "source": "支付宝",
+      "new": 966,
+      "duplicates": 0,
+      "conflicts": 0,
+      "invalid": 0,
+      "totalSaved": 1189
+    },
+    {
+      "source": "宁波银行",
+      "new": 289,
+      "duplicates": 0,
+      "conflicts": 0,
+      "invalid": 0,
+      "totalSaved": 1478
+    },
+    {
+      "source": "招商银行",
+      "new": 10,
+      "duplicates": 0,
+      "conflicts": 0,
+      "invalid": 0,
+      "totalSaved": 1488
+    }
+  ],
+  "acceptance": {
+    "recordCount": 1488,
+    "importCount": 4,
+    "allImportsValid": true,
+    "uniqueIds": true,
+    "noDemo": true,
+    "links": [
+      {
+        "example": "redPacket",
+        "relationshipSaved": true,
+        "valid": true,
+        "pairNetZero": true,
+        "oneObject": true,
+        "canUndo": true
+      },
+      {
+        "example": "familyTransfer",
+        "relationshipSaved": true,
+        "valid": true,
+        "pairNetZero": true,
+        "oneObject": true,
+        "canUndo": true
+      }
+    ],
+    "bankNeutral": true,
+    "noNewClassificationRules": true,
+    "visibleTotalMatches": true,
+    "currentViewOverview": true
+  },
+  "allOriginalRowsPreserved": true,
+  "reloadedSuccessfully": true,
+  "exampleTabsVisible": true,
+  "applicationErrors": 0,
+  "browser": "158.0.8127.90",
+  "complete": true
+}

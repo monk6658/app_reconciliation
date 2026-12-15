@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSnapshotStore } from '../src/snapshotStore.js';
+import { parseWechatRows, WECHAT_HEADERS } from '../src/parser.js';
+import { classifyRecords } from '../src/recordActions.js';
 
 function memoryIO() {
   const files = new Map();
@@ -49,4 +51,24 @@ test('a failed native write does not replace the committed ledger', async () => 
   io.write = async () => { throw new Error('disk failed'); };
   await assert.rejects(store.saveRecord({ ...record('1'), category: '购物' }), /disk failed/);
   assert.equal((await store.loadLedger()).records[0].category, '教育');
+});
+
+test('batch classification is persisted atomically and reimport compares original source after edits', async () => {
+  const io = memoryIO();
+  const store = createSnapshotStore(io);
+  const input = parseWechatRows([WECHAT_HEADERS,
+    ['2026-12-01 14:20:37', '商户消费', '虚构商户', '图书', '支出', 128, '零钱', '支付成功', 'P1', 'M1', '/'],
+    ['2026-12-02 14:20:37', '商户消费', '虚构商户', '图书', '支出', 50, '零钱', '支付成功', 'P2', 'M2', '/']]);
+  await store.importRecords(input, '虚构.xlsx');
+  const changes = classifyRecords(input.records, input.records.map(record => record.id), '购物');
+  changes[0].amountCents = 14000;
+  await store.saveRecords(changes);
+  const reopened = createSnapshotStore(io);
+  const result = await reopened.importRecords(input, '虚构.xlsx');
+  assert.deepEqual([result.newCount, result.duplicateCount, result.conflictCount], [0, 2, 0]);
+  const saved = await reopened.loadLedger();
+  assert.equal(saved.records[0].amountCents, 14000);
+  assert.ok(saved.records.every(record => record.category === '购物'));
+  await assert.rejects(reopened.saveRecords([{ ...saved.records[0], category: '日用' }, { id: 'missing' }]));
+  assert.equal((await reopened.loadLedger()).records[0].category, '购物');
 });

@@ -6,6 +6,8 @@ dist/
 !public/demo-wechat.xlsx
 *.xls
 *.csv
+*.pdf
+*.zip
 *.tsv
 *.sqlite
 *.db
